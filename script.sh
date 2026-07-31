@@ -6,3 +6,4 @@ echo "This is new line"
 
 It was one more error
 one more line
+And one more line
