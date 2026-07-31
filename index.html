@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>312 Kitchen Menu</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #faf6f0;
+    color: #2b2b2b;
+  }
+  header {
+    background: #2b2b2b;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+  header p {
+    margin-top: 10px;
+    color: #d4a373;
+    font-style: italic;
+  }
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  .category {
+    margin-bottom: 40px;
+  }
+  .category h2 {
+    color: #d4a373;
+    border-bottom: 2px solid #d4a373;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+  }
+  .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 15px;
+  }
+  .item-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+  .item-desc {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    margin-top: 2px;
+  }
+  .item-price {
+    font-weight: bold;
+    color: #2b2b2b;
+    white-space: nowrap;
+    margin-left: 20px;
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #2b2b2b;
+    color: #ccc;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>312 Kitchen</h1>
+  <p>Fresh food, honest prices</p>
+</header>
+
+<main>
+
+  <div class="category">
+    <h2>Starters</h2>
+    <div class="item">
+      <div>
+        <span class="item-name">Garlic Bread</span>
+        <span class="item-desc">Toasted baguette, garlic butter, herbs</span>
+      </div>
+      <span class="item-price">$5</span>
+    </div>
+    <div class="item">
+      <div>
+        <span class="item-name">Tomato Soup</span>
+        <span class="item-desc">Roasted tomato, basil, cream</span>
+      </div>
+      <span class="item-price">$6</span>
+    </div>
+  </div>
+
+  <div class="category">
+    <h2>Main Course</h2>
+    <div class="item">
+      <div>
+        <span class="item-name">Grilled Chicken</span>
+        <span class="item-desc">Lemon herb chicken, roasted vegetables</span>
+      </div>
+      <span class="item-price">$14</span>
+    </div>
+    <div class="item">
+      <div>
+        <span class="item-name">Beef Burger</span>
+        <span class="item-desc">Cheddar, lettuce, tomato, fries</span>
+      </div>
+      <span class="item-price">$12</span>
+    </div>
+    <div class="item">
+      <div>
+        <span class="item-name">Pasta Alfredo</span>
+        <span class="item-desc">Creamy parmesan sauce, mushrooms</span>
+      </div>
+      <span class="item-price">$11</span>
+    </div>
+  </div>
+
+  <div class="category">
+    <h2>Desserts</h2>
+    <div class="item">
+      <div>
+        <span class="item-name">Chocolate Cake</span>
+        <span class="item-desc">Warm chocolate cake, vanilla ice cream</span>
+      </div>
+      <span class="item-price">$6</span>
+    </div>
+  </div>
+
+  <div class="category">
+    <h2>Drinks</h2>
+    <div class="item">
+      <div>
+        <span class="item-name">Fresh Lemonade</span>
+      </div>
+      <span class="item-price">$3</span>
+    </div>
+    <div class="item">
+      <div>
+        <span class="item-name">Coffee</span>
+      </div>
+      <span class="item-price">$3</span>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p>Open Daily 9:00 AM - 10:00 PM</p>
+</footer>
+
+</body>
+</html>
